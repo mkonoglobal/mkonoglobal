@@ -3,31 +3,49 @@
 </p>
 
 <h1 align="center">Mkono Global</h1>
-<p align="center"><b>Execution as a Service.</b><br>Not a promise. Evidence.</p>
+<p align="center"><b>Get things done in Kenya from abroad. Verify before you pay.</b><br>Execution as a Service. Not a promise. Evidence.</p>
 
 ---
 
-People, businesses, NGOs and institutions outside Kenya need things done and verified in Kenya. Mkono Global is the ground verification and intelligence layer that gets it done, so you do not have to be there, and shows you the evidence.
+You live in the USA, the UK, Canada, Europe or the Gulf. Something needs to happen in Kenya, and you cannot be there. Mkono Global is the ground verification and intelligence layer in Kenya for the diaspora, NGOs, businesses, organizations and institutions abroad. You approve. We execute. You see the evidence.
 
-### The Mkono Execution Standard
+## Get It Done in Kenya From Abroad
+
+Execution with proof, so you do not have to be there.
+
+- School and university fees paid to the institution
+- Medical bills, medication and care for family in Kenya
+- Building a house in Kenya from abroad: buy construction materials and see real progress
+- Check on your property, land and projects in Kenya
+- Business payments, government documents and event support
+- Program support and field verification for NGOs and organizations
+
+Every request ends with evidence against what you approved: receipts, photos and confirmation from the people involved.
+
+## Verify Before You Pay
+
+Know before you spend. Research and verification in Kenya before you commit.
+
+- Is this company, supplier or contractor real, reachable and safe?
+- Does this till number, paybill or bank account belong to who it claims?
+- Is this property, price or opportunity what you were told?
+- Market research and feasibility before you invest in Kenya
+
+You get a clear answer with the evidence behind it, so you decide with facts, not hope.
+
+## The Mkono Execution Standard
 
 1. **Define** what needs to happen.
 2. **Confirm** your investment amount and timeline.
 3. **Approve.** Nothing starts without your approval.
 4. **Execute.** Mkono Global Operations, our team in Kenya, carries out the work.
-5. **Prove.** You see the evidence against what you approved.
+5. **Prove.** You see the evidence.
 
-### Know before you spend
-
-Research and verification before you commit: a company, a supplier, a property, a till or paybill number. You decide with facts, not hope.
-
-### Three AI engines in production
-
-Client conversations, market intelligence and research, and documents and proof each run on an AI engine. Our own team approves what matters.
+Three AI engines in production run client conversations, market intelligence and research, and documents and proof. Our own team approves what matters. Write in any language, any time, on WhatsApp.
 
 ---
 
-**Reach Mkono Global:** [mkonoglobal.com](https://mkonoglobal.com) · [LinkedIn](https://www.linkedin.com/company/mkonoglobal) · [YouTube](https://www.youtube.com/@MkonoGlobal) · [Instagram](https://www.instagram.com/mkono.global/) · [TikTok](https://www.tiktok.com/@mkono.global)
+**Start at [mkonoglobal.com](https://mkonoglobal.com)** · [LinkedIn](https://www.linkedin.com/company/mkonoglobal) · [YouTube](https://www.youtube.com/@MkonoGlobal) · [Instagram](https://www.instagram.com/mkono.global/) · [TikTok](https://www.tiktok.com/@mkono.global)
 
 **Leadership:** [joshwahome.com](https://joshwahome.com)
 
