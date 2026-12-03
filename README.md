@@ -45,9 +45,18 @@ Three AI engines in production run client conversations, market intelligence and
 
 ---
 
-**Start at [mkonoglobal.com](https://mkonoglobal.com)** · [LinkedIn](https://www.linkedin.com/company/mkonoglobal) · [YouTube](https://www.youtube.com/@MkonoGlobal) · [Instagram](https://www.instagram.com/mkono.global/) · [TikTok](https://www.tiktok.com/@mkono.global)
+## Reach Mkono Global
 
-**Leadership:** [joshwahome.com](https://joshwahome.com)
+| | |
+|---|---|
+| **WhatsApp** | [+1 878-217-7151](https://wa.me/18782177151) · any time, in any language |
+| **Email** | [execute@mkonoglobal.com](mailto:execute@mkonoglobal.com) |
+| **Call (United States)** | +1 484-985-0420 |
+| **Website** | [mkonoglobal.com](https://mkonoglobal.com) |
+| **Follow** | [LinkedIn](https://www.linkedin.com/company/mkonoglobal) · [YouTube](https://www.youtube.com/@MkonoGlobal) · [Instagram](https://www.instagram.com/mkono.global/) · [TikTok](https://www.tiktok.com/@mkono.global) |
+| **Leadership** | [joshwahome.com](https://joshwahome.com) |
+
+Payment instructions come only from our official WhatsApp.
 
 We never ask for your bank details, card information, or passwords.
 
